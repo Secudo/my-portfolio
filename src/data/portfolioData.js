@@ -133,7 +133,7 @@ export const projects = [
     description:
       "A web and mobile service-matching app designed to help unemployed individuals find work by showcasing their skills while allowing users to post and request tasks.",
     imageUrl: projectImages["../assets/projects/Chore_Up.png"],
-    tech: ["Quasar","Vue.js","HTML", "JavaScript", "CSS","Mobile-First Design"],
+    tech: ["Quasar", "Vue.js", "HTML", "JavaScript", "CSS", "Mobile-First Design"],
     repoUrl: "https://github.com/Secudo/ChoreUp",
     liveUrl: "https://secudo.github.io/ChoreUp/",
   },
@@ -143,7 +143,7 @@ export const projects = [
     description:
       "A fan-built Marvel Universe archive featuring character and title details with direct streaming links connected to Disney+.",
     imageUrl: projectImages["../assets/projects/Cinematic_Archive.png"],
-    tech: ["Quasar","Vue.js","HTML", "JavaScript", "CSS",],
+    tech: ["Quasar", "Vue.js", "HTML", "JavaScript", "CSS"],
     repoUrl: "https://github.com/Secudo/Marvel-Universe",
     liveUrl: "https://secudo.github.io/Marvel-Universe/",
   },
@@ -153,7 +153,7 @@ export const projects = [
     description:
       "A health and wellness calculator that lets users compute their Body Mass Index (BMI) and assess their overall health status.",
     imageUrl: projectImages["../assets/projects/Infotrition.png"],
-    tech: ["Quasar","Vue.js","HTML", "JavaScript", "CSS"],
+    tech: ["Quasar", "Vue.js", "HTML", "JavaScript", "CSS"],
     repoUrl: "https://github.com/Secudo/InfoTrition",
     liveUrl: "https://secudo.github.io/InfoTrition/",
   },
@@ -163,7 +163,7 @@ export const projects = [
     description:
       "An organized viewing guide that arranges Marvel movies in the recommended watch order for fans and newcomers.",
     imageUrl: projectImages["../assets/projects/marvel_studios.png"],
-    tech: ["Quasar","Vue.js","HTML", "JavaScript", "CSS"],
+    tech: ["Quasar", "Vue.js", "HTML", "JavaScript", "CSS"],
     repoUrl: "https://github.com/Secudo/Marvel_universe",
     liveUrl: "https://secudo.github.io/Marvel_universe/",
   },
@@ -177,8 +177,87 @@ export const projects = [
     repoUrl: "",
     liveUrl: "https://paperpartyco.blogspot.com",
   },
+  {
+    id: 6,
+    title: "Becric — Rewards Roulette",
+    category: "Web App Feature • Built from Scratch",
+    status: "Completed",
+    description:
+      "Built from scratch as a rewards roulette feature for an existing web application to provide interactive reward incentives.",
+    tech: ["JavaScript", "HTML", "CSS", "Web App Integration"],
+    // Update filenames/extensions (.png / .jpg) to match what is inside src/assets/projects/
+    media: [
+      {
+        type: "image",
+        src: projectImages["../assets/projects/becric_1.jpg"],
+        caption: "Roulette progress — Stage 1",
+      },
+      {
+        type: "image",
+        src: projectImages["../assets/projects/becric_2.jpg"],
+        caption: "Roulette progress — Stage 2",
+      },
+      {
+        type: "image",
+        src: projectImages["../assets/projects/becric_3.jpg"],
+        caption: "Roulette progress — Stage 3",
+      },
+    ],
+    repoUrl: "",
+    liveUrl: "",
+  },
+  {
+    id: 7,
+    title: "LegaVenture",
+    category: "Mobile App (Android Studio) • Built Solo from Scratch",
+    status: "In Progress",
+    description:
+      "Created solo from scratch in Android Studio as a company mobile project. Users can buy concert tickets in-app and receive a generated QR code to present to guards or at the venue.",
+    tech: ["Android Studio", "Java", "QR Code Generation", "Mobile UI"],
+    media: [
+      {
+        type: "image",
+        src: projectImages["../assets/projects/legaventure_1.jpg"],
+        caption: "Photo 1 — Concert ticket selection",
+      },
+      {
+        type: "image",
+        src: projectImages["../assets/projects/legaventure_2.jpg"],
+        caption: "Photo 2 — Generated entry QR code",
+      },
+      {
+        type: "video",
+        src: `${import.meta.env.BASE_URL}projects/legaventure.mp4`,
+        caption: "Video — App walkthrough",
+      },
+    ],
+    repoUrl: "",
+    liveUrl: "",
+  },
+  {
+    id: 8,
+    title: "Aldhabaan — Law Firm Website",
+    category: "Bilingual Web & Backend • English ↔ Arabic",
+    status: "Delivered",
+    description:
+      "Company law firm website with English-to-Arabic and Arabic-to-English translation, custom backend setup, and full entry of all translated sentences.",
+    tech: ["Backend", "English ↔ Arabic", "HTML", "CSS", "JavaScript"],
+    media: [
+      {
+        type: "video",
+        src: "./projects/aldhabaan_1.mp4",
+        caption: "Video 1 — English ↔ Arabic translation & UI",
+      },
+        {
+        type: "video",
+        src: `${import.meta.env.BASE_URL}projects/aldhabaan_2.mp4`,
+        caption: "Video 2 — Backend & translated content entry",
+      },
+    ],
+    repoUrl: "",
+    liveUrl: "",
+  },
 ];
-
 export const experience = [
   {
     id: 1,
